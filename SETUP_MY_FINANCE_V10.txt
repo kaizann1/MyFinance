@@ -1,0 +1,12 @@
+MY FINANCE V10 — LOCAL MODE (NO LOGIN)
+
+Deploy: upload ZIP ini ke Netlify melalui Deploys > manual deploy.
+
+- Aplikasi langsung masuk Dashboard.
+- Tidak ada login, registrasi, Google Login, Firebase Authentication, atau Firestore.
+- Data tersimpan otomatis di LocalStorage browser/perangkat ini.
+- AI hanya tersedia pada halaman khusus melalui tombol MY FINANCE AI di navigasi bawah.
+- Widget/bubble AI global di luar halaman AI disembunyikan/dibersihkan.
+- Ekspor cadangan JSON tersedia di Profil > Data & Penyimpanan.
+
+Catatan: data lokal tidak otomatis tersinkron antarperangkat. Simpan backup JSON secara berkala.
